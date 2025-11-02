@@ -1,0 +1,23 @@
+
+Start a local PHP server:
+```bash
+php -S localhost:8000
+```
+
+Open `http://localhost:8000/index.php`.
+Create article with co-author(s) and test edit/lock features.
+
+## Acceptance Test Screenshot Instructions
+1. **Test 1:** Login as Zolly → Create new article → Add John as co-author → Save → Screenshot of success.
+2. **Test 2:** Login as John → Open same article → Edit → Save → Screenshot of successful edit.
+3. **Test 3:**
+   - **BASIC:** Both Zolly and John can edit → last save wins → screenshot both edit pages.
+   - **ADVANCED:** While John editing, Zolly sees “Article locked” alert → screenshot the alert.
+
+## Features
+- Add co-authors via email
+- Edit article by author or co-author
+- Locking system prevents simultaneous edits
+- Lock auto-refresh every minute
+- Lock expires 5 minutes after inactivity
+- Clean UI with basic CSS styling

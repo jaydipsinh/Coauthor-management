@@ -1,0 +1,12 @@
+{
+  "name": "coauthor-management",
+  "version": "1.0.0",
+  "description": "Article co-author management project",
+  "main": "index.js",
+  "scripts": {
+    "submit": "echo Submitting project with key a0Bfv000004chb7EAA"
+  },
+  "keywords": [],
+  "author": "Jaydipsinh Gohil",
+  "license": "ISC"
+}
